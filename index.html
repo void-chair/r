@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Редирект на Void Chair</title>
+    <script>
+        // Целевой IP или домен форума
+        var targetBase = "https://185.27.134.101";
+
+        var fullPath = window.location.pathname + window.location.search + window.location.hash;
+
+        var redirectUrl = targetBase + fullPath;
+
+        window.location.replace(redirectUrl);
+    </script>
+</head>
+<body>
+    <p>Перенаправление на форум... Если не сработало, <a href="#" id="manual-link">нажмите сюда</a>.</p>
+    <script>
+        document.getElementById('manual-link').href = redirectUrl;
+    </script>
+</body>
+</html>
